@@ -1,0 +1,6 @@
+{
+  "name": "Tandoor Street",
+  "description": "Slow-cooked. Tandoor-kissed. Modern Indian kitchen in Indiranagar, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
